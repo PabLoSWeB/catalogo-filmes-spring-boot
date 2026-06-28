@@ -1,0 +1,8 @@
+POST http://localhost:8080/midias
+Content-Type: application/json
+
+{
+  "titulo": "Interestelar",
+  "anoLancamento": 2014,
+  "genero": "Ficção Científica"
+}

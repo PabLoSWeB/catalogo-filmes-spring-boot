@@ -1,0 +1,47 @@
+### Criar mídia 1
+POST http://localhost:8080/midias/criado
+Content-Type: application/json
+
+{
+    "titulo": "Interestelar",
+    "anoLancamento": 2014,
+    "midia": "FILME",
+    "status": "ASSISTIDO",
+    "nota": 9.5,
+    "genero": "DRAMA"
+}
+
+###
+
+### Criar mídia 2
+POST http://localhost:8080/midias/criado
+Content-Type: application/json
+
+{
+    "titulo": "Breaking Bad",
+    "anoLancamento": 2008,
+    "midia": "SERIE",
+    "status": "ASSISTINDO",
+    "nota": 10.0,
+    "genero": "ACAO"
+}
+
+###
+
+### Listar todas
+GET http://localhost:8080/midias/lista
+
+###
+
+### Buscar por ID
+GET http://localhost:8080/midias/id/45
+
+###
+
+### Calcular média das notas
+GET http://localhost:8080/midias/medias
+
+###
+
+### Deletar
+DELETE http://localhost:8080/midias/deletar/45
