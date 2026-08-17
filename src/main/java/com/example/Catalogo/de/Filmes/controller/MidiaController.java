@@ -32,7 +32,6 @@ public class MidiaController {
 
     @PostMapping("/criado")
     public Midia criarNovo(@RequestBody Midia midia) {
-        //TODO: process POST request
         return midiaService.salvarMidias(midia);
     }
 

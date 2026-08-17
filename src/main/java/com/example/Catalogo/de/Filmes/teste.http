@@ -34,7 +34,7 @@ GET http://localhost:8080/midias/lista
 ###
 
 ### Buscar por ID
-GET http://localhost:8080/midias/id/45
+GET http://localhost:8080/midias/id/4
 
 ###
 
@@ -44,4 +44,4 @@ GET http://localhost:8080/midias/medias
 ###
 
 ### Deletar
-DELETE http://localhost:8080/midias/deletar/45
+DELETE http://localhost:8080/midias/deletar/4

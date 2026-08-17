@@ -3,13 +3,11 @@ package com.example.Catalogo.de.Filmes.service;
 import java.util.List;
 
 import org.springframework.stereotype.Service;
-import org.springframework.web.bind.annotation.PathVariable;
 
 import com.example.Catalogo.de.Filmes.exception.RecursoNaoEncontradoException;
 import com.example.Catalogo.de.Filmes.model.Midia;
 import com.example.Catalogo.de.Filmes.repository.MidiaRepository;
 
-import jakarta.persistence.Id;
 
 
 @Service
@@ -42,12 +40,11 @@ public class MidiaService {
         midiaRepository.deleteById(id);
     }
 
-    double soma = 0;
-    int i = 0;
-    double media = 0;
-
+    
     public double calcularMediaNotas(){
         List<Midia> midia = listaMidias();
+        double soma = 0;
+        int i = 0;
         for (i = 0; midia.size() > i; i++){
             soma = midia.get(i).getNota() + soma;
 
